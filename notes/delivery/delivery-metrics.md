@@ -4,9 +4,9 @@ description: "How to measure software delivery and developer productivity: DORA 
 why: "Founders and boards ask whether engineering is getting faster, and the wrong metric does damage once it becomes a target. Research links a few delivery measures to better results, and counts of output such as lines of code mislead."
 reviewed: 2026-11-22
 sidebar:
-  order: 4
+  order: 5
 tags: [dora, space, developer-experience, productivity, metrics]
-related: [delivery/ci-cd, delivery/code-review, agentic-engineering/adoption, team/engineering-strategy, team/technical-leadership]
+related: [delivery/planning, delivery/ci-cd, delivery/code-review, agentic-engineering/adoption, team/engineering-strategy, team/technical-leadership]
 sources:
   - title: "DORA's software delivery performance metrics"
     author: Nathen Harvey (DORA)
