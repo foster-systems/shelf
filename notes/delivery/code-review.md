@@ -4,7 +4,7 @@ description: "How a team reviews changes to its code: what reviewers look for, h
 why: "Where changes wait for review, review speed sets much of a team's lead time. Review is also how a small team spreads knowledge of the codebase and how it meets the separation of duties that compliance audits ask for."
 reviewed: 2026-11-22
 sidebar:
-  order: 3
+  order: 4
 tags: [code-review, pull-requests, pair-programming, change-approval]
 related: [delivery/ci-cd, delivery/testing-strategy, delivery/delivery-metrics, agentic-engineering/delivery, agentic-engineering/supervising-agents, law-and-compliance/soc2-and-iso27001]
 sources:

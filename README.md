@@ -79,8 +79,9 @@ Setting up cloud infrastructure, running software on it and paying for it.
 
 ### [Delivery](notes/delivery/)
 
-Getting changes to production: pipelines, tests, code review and how to measure the result.
+Planning work and getting changes to production: estimates, pipelines, tests, code review and how to measure the result.
 
+- [Planning and estimation](notes/delivery/planning.md): How a software team plans its work, splits it into small pieces and forecasts when it will be done: agile methods, Scrum, Kanban and the research on time predictions.
 - [CI/CD](notes/delivery/ci-cd.md): How code gets from commit to production: continuous integration and delivery, branching, deployment safety and feature flags.
 - [Testing strategy](notes/delivery/testing-strategy.md): What to test at which level: the test pyramid and its alternatives, contract tests and code coverage.
 - [Code review](notes/delivery/code-review.md): How a team reviews changes to its code: what reviewers look for, how fast reviews should be, and whether to review before or after merging.

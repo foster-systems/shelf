@@ -4,7 +4,7 @@ description: "What to test at which level: the test pyramid and its alternatives
 why: "A test suite runs on every change and costs time on each one. What each level of test buys decides whether a small team gets fast, trusted feedback or a slow, flaky build that people learn to ignore."
 reviewed: 2026-11-22
 sidebar:
-  order: 2
+  order: 3
 tags: [testing, test-pyramid, integration-tests, contract-tests, code-coverage]
 related: [foundations/tdd, delivery/ci-cd, delivery/code-review, architecture/api-design]
 sources:

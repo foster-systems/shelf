@@ -6,7 +6,7 @@ reviewed: 2026-11-23
 sidebar:
   order: 1
 tags: [product, discovery, customer-interviews, product-market-fit, shaping]
-related: [product-and-business/go-to-market, product-and-business/saas-metrics, data/product-analytics, team/team-design]
+related: [product-and-business/go-to-market, product-and-business/saas-metrics, data/product-analytics, delivery/planning, team/team-design]
 sources:
   - title: "The only thing that matters"
     author: Marc Andreessen

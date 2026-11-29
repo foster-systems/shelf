@@ -4,7 +4,7 @@ description: "How code gets from commit to production: continuous integration an
 why: "A small team ships often only when each release is cheap and easy to undo. How changes are integrated, deployed and switched on decides how fast a company learns from users and how much a bad deploy costs."
 reviewed: 2026-11-22
 sidebar:
-  order: 1
+  order: 2
 tags: [continuous-integration, continuous-delivery, deployment, feature-flags, trunk-based-development, canary]
 related: [delivery/testing-strategy, delivery/code-review, delivery/delivery-metrics, agentic-engineering/delivery, data/databases, reliability/slos]
 sources:
