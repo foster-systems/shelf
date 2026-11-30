@@ -4,7 +4,7 @@ description: "The EU regulation on access to data from connected products and on
 why: "Its switching rules cover every SaaS provider regardless of size: contracts must let customers leave, data must be exportable through open interfaces, and switching charges end on 12 January 2027. A SaaS product tied to a connected device also falls under its data access rules."
 reviewed: 2026-11-23
 sidebar:
-  order: 5
+  order: 6
 tags: [data-act, eu-law, compliance, cloud-switching, interoperability, data-portability]
 related: [law-and-compliance/saas-contracts, law-and-compliance/gdpr, architecture/multi-tenancy, architecture/build-or-buy, product-and-business/enterprise-readiness]
 sources:
