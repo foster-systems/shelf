@@ -4,7 +4,7 @@ description: "The EU rules for selling apps, digital content, digital services a
 why: "A company that sells to consumers in the EU must give set information before the order, let buyers withdraw within 14 days and keep a digital product in conformity, with updates, for as long as the contract runs. A service paid for with personal data is covered too. Fake reviews are banned outright, and hidden subscription terms and manipulative design can be unfair practices. A proposed Digital Fairness Act would add rules for dark patterns, free trials, automatic renewals and online cancellation."
 reviewed: 2026-11-20
 sidebar:
-  order: 6
+  order: 7
 tags: [consumer-law, eu-law, compliance, right-of-withdrawal, digital-content, subscriptions, dark-patterns, digital-fairness-act]
 related: [law-and-compliance/saas-contracts, law-and-compliance/cookies, law-and-compliance/gdpr, law-and-compliance/digital-services-act, product-and-business/pricing-and-billing]
 sources:

@@ -6,7 +6,7 @@ reviewed: 2026-11-18
 sidebar:
   order: 4
 tags: [nis2, cra, eu-law, compliance, cybersecurity, incident-reporting, sbom]
-related: [security/vulnerability-handling, security/supply-chain, reliability/incidents, law-and-compliance/gdpr, law-and-compliance/soc2-and-iso27001]
+related: [law-and-compliance/dora, security/vulnerability-handling, security/supply-chain, reliability/incidents, law-and-compliance/gdpr, law-and-compliance/soc2-and-iso27001]
 sources:
   - title: "Directive (EU) 2022/2555 (NIS 2 Directive)"
     author: European Union
