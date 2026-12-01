@@ -4,9 +4,9 @@ description: "Two EU cybersecurity laws: NIS2 binds providers of services such a
 why: "A SaaS provider falls under NIS2 as a cloud computing service provider once it is medium-sized or larger under the EU definition; a smaller one that sells to NIS2 entities meets NIS2 terms through their supply-chain duties. A web app used only through a browser is not a Cyber Resilience Act product, but an installed client or mobile app is, and the backend it needs is covered with it."
 reviewed: 2026-11-18
 sidebar:
-  order: 4
+  order: 5
 tags: [nis2, cra, eu-law, compliance, cybersecurity, incident-reporting, sbom]
-related: [law-and-compliance/dora, security/vulnerability-handling, security/supply-chain, reliability/incidents, law-and-compliance/gdpr, law-and-compliance/soc2-and-iso27001]
+related: [law-and-compliance/dora, law-and-compliance/product-liability, security/vulnerability-handling, security/supply-chain, reliability/incidents, law-and-compliance/gdpr, law-and-compliance/soc2-and-iso27001]
 sources:
   - title: "Directive (EU) 2022/2555 (NIS 2 Directive)"
     author: European Union
