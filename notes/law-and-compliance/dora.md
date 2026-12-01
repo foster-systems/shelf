@@ -4,7 +4,7 @@ description: "The EU regulation on ICT risk in the financial sector, and the con
 why: "A software company that sells to an EU bank, insurer, payment or e-money institution, investment firm or crypto-asset service provider becomes an ICT third-party service provider of that customer under DORA, which has applied since 17 January 2025. The customer must write set terms into the contract, more of them when the service supports a critical or important function, set conditions on the provider's subcontractors and record the provider in a register for its supervisor. A fintech that is itself a financial entity is bound by the regulation directly, with a simplified regime for the smallest entities."
 reviewed: 2026-11-30
 sidebar:
-  order: 5
+  order: 6
 tags: [dora, eu-law, compliance, financial-services, third-party-risk, cloud]
 related: [law-and-compliance/nis2-and-cra, law-and-compliance/saas-contracts, law-and-compliance/data-act, product-and-business/enterprise-readiness, law-and-compliance/soc2-and-iso27001, reliability/backups]
 sources:

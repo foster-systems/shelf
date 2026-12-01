@@ -4,9 +4,9 @@ description: "The agreements a SaaS company signs with business customers: the s
 why: "Customers ask for these contracts before they buy, and the terms commit the product to uptime, security, sub-processors and exit. Standard forms and the EU's own clauses save negotiation and show what counts as normal."
 reviewed: 2026-11-23
 sidebar:
-  order: 9
+  order: 11
 tags: [contracts, saas, sla, dpa, sub-processors, gdpr]
-related: [law-and-compliance/gdpr, law-and-compliance/data-act, law-and-compliance/dora, law-and-compliance/consumer-law, law-and-compliance/soc2-and-iso27001, product-and-business/enterprise-readiness, reliability/slos]
+related: [law-and-compliance/gdpr, law-and-compliance/data-act, law-and-compliance/dora, law-and-compliance/consumer-law, law-and-compliance/product-liability, law-and-compliance/soc2-and-iso27001, product-and-business/enterprise-readiness, reliability/slos]
 sources:
   - title: Cloud Service Agreement
     author: Common Paper

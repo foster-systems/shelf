@@ -4,9 +4,9 @@ description: "The EU regulation on AI systems and general-purpose AI models, as 
 why: "It applies to companies that put AI systems on the EU market or use them in the EU, and to others whose AI output is used there. Duties depend on the company's role, provider or deployer, and on the system's risk tier. A product with a chatbot has had transparency duties since August 2026. Generative systems already on the market by then must mark their output as AI-generated from December 2026, and most high-risk duties apply from December 2027."
 reviewed: 2026-11-23
 sidebar:
-  order: 3
+  order: 4
 tags: [ai-act, eu-law, compliance, transparency, gpai, high-risk, gdpr]
-related: [law-and-compliance/gdpr, security/ai-features, agentic-engineering/governance, ai-engineering/model-choice]
+related: [law-and-compliance/gdpr, law-and-compliance/product-liability, security/ai-features, agentic-engineering/governance, ai-engineering/model-choice]
 sources:
   - title: "Regulation (EU) 2024/1689 (AI Act), consolidated text"
     author: European Union

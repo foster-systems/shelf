@@ -4,7 +4,7 @@ description: "The rules that decide which country's labour law, social security 
 why: "A remote team often has engineers in countries where the company has no office. Their country's mandatory labour law protects them whatever the contract says, and they are usually insured for social security where they work. A home office can also give the company a taxable presence in that country, and a contractor who works like an employee can be reclassified as one."
 reviewed: 2026-11-24
 sidebar:
-  order: 14
+  order: 15
 tags: [employment, remote-work, telework, social-security, permanent-establishment, contractors, eu-law, compliance]
 related: [team/hiring, team/team-design, team/levels-and-pay, law-and-compliance/intellectual-property, law-and-compliance/vat-and-sales-tax]
 sources:
